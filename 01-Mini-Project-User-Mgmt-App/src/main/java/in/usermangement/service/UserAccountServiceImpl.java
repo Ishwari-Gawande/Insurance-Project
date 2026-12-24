@@ -1,6 +1,7 @@
 package in.usermangement.service;
 
 import java.util.List;
+import java.util.Optional;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
@@ -33,13 +34,23 @@ public class UserAccountServiceImpl implements UserAccountService {
 	
 	@Override
 	public List<UserAccount> getAllUserAccounts() {
-		// TODO Auto-generated method stub
-		return null;
+
+		//List<UserAccount>accounts =userAccRepo.findAll();
+        //return accounts;
+		//OR
+		
+    return userAccRepo.findAll();
 	}
 
 	@Override
 	public UserAccount getUserAcc(Integer userId) {
-		// TODO Auto-generated method stub
+		
+		Optional<UserAccount> findById=userAccRepo.findById(userId);
+		
+		if(findById.isPresent()) {
+			return findById.get();
+		}
+		
 		return null;
 	}
 
