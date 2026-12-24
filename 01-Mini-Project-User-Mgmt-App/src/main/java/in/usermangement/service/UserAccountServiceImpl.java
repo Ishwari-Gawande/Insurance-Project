@@ -56,13 +56,31 @@ public class UserAccountServiceImpl implements UserAccountService {
 
 	@Override
 	public boolean deleteUserAcc(Integer userId) {
-		// TODO Auto-generated method stub
+		
+	boolean existById=	userAccRepo.existsById(userId);
+		if(existById) {
+			return true;
+		}
 		return false;
+		
+		//OR
+//		try {
+//			userAccRepo.deleteById(userId);
+//          return true;
+//		}catch(Exception e){
+//			e.printStackTrace();
+//		}
+//		return false;
 	}
 
 	@Override
 	public boolean updateUserAccStatus(Integer userId, String status) {
-		// TODO Auto-generated method stub
+		try {
+		userAccRepo.updateUserAccStatus(userId, status);
+		return true;
+		}catch (Exception e) {
+			e.printStackTrace();
+		}
 		return false;
 	}
 
