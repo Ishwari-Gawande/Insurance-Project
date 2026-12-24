@@ -2,16 +2,35 @@ package in.usermangement.service;
 
 import java.util.List;
 
-import in.usermangement.entities.UserAccount;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
 
+import in.usermangement.entities.UserAccount;
+import in.usermangement.repository.UserAccountRepo;
+
+@Service
 public class UserAccountServiceImpl implements UserAccountService {
 
+	@Autowired
+	private UserAccountRepo userAccRepo;
+	
+	
 	@Override
 	public String saveOrUpdateUserAcc(UserAccount userAcc) {
-		// TODO Auto-generated method stub
-		return null;
+      
+		Integer userId=userAcc.getUserId();
+	
+		userAccRepo.save(userAcc);
+		
+		if(userId==null) {
+			return "User Record Saved";
+		}else {
+			return "User Record Updated";
+		}
 	}
 
+	//36:50
+	
 	@Override
 	public List<UserAccount> getAllUserAccounts() {
 		// TODO Auto-generated method stub

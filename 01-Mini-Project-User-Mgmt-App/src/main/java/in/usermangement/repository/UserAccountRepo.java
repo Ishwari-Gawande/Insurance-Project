@@ -1,5 +1,11 @@
 package in.usermangement.repository;
 
-public interface UserAccountRepo {
+import org.springframework.data.jpa.repository.JpaRepository;
 
+import in.usermangement.entities.UserAccount;
+
+public interface UserAccountRepo extends JpaRepository<UserAccount,Integer>{
+
+	
+	
 }
