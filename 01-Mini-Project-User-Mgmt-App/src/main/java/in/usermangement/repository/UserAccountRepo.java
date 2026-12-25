@@ -11,7 +11,7 @@ public interface UserAccountRepo extends JpaRepository<UserAccount,Integer>{
 
 	@Modifying
 	@Transactional
-	@Query("update userAccount set activeSw=:status where userId:userId")
+	@Query("UPDATE UserAccount SET activeSw = :status WHERE userId = :userId")
 public void updateUserAccStatus(Integer userId,String status);	
 	
 }
