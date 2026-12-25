@@ -20,7 +20,7 @@ public class UserAccount {
 	
 	private String email;
 	
-	private long phNo;
+	private long phno;
 	
 	private String gender;
 	
@@ -60,12 +60,12 @@ public class UserAccount {
 		this.email = email;
 	}
 
-	public long getPhNo() {
-		return phNo;
+	public long getPhno() {
+		return phno;
 	}
 
-	public void setPhNo(long phNo) {
-		this.phNo = phNo;
+	public void setPhno(long phno) {
+		this.phno = phno;
 	}
 
 	public String getGender() {
@@ -118,10 +118,10 @@ public class UserAccount {
 
 	@Override
 	public String toString() {
-		return "UserAccount [userId=" + userId + ", fullName=" + fullName + ", email=" + email + ", phNo=" + phNo
+		return "UserAccount [userId=" + userId + ", fullName=" + fullName + ", email=" + email + ", phno=" + phno
 				+ ", gender=" + gender + ", dob=" + dob + ", ssn=" + ssn + ", activeSw=" + activeSw + ", createdDate="
 				+ createdDate + ", updatedDate=" + updatedDate + "]";
 	}
-	
+
 	
 }

@@ -11,7 +11,7 @@
   <body>
   
  <div class="container mt-5">
- <h3>User Creation</h3>
+ <h3>User Account Form</h3>
  </div>
  
  <form th:action="@{/save-user}" th:object="${user}" method="post">
@@ -27,6 +27,27 @@
   <tr>
  <td>Email : </td>
  <td><input type="email" th:field="*{email}"/></td>
+ </tr>
+ 
+   <tr>
+ <td>Phno : </td>
+ <td><input type="number" th:field="*{phno}"/></td>
+ </tr>
+ 
+   <tr>
+ <td>SSN : </td>
+ <td><input type="number" th:field="*{ssn}"/></td>
+ </tr>
+  
+    <tr>
+ <td>DOB : </td>
+ <td><input type="date" th:field="*{dob}"/></td>
+ </tr>
+ 
+    <tr>
+ <td>Gender : </td>
+ <td><input type="radio" th:field="*{gender}" value="M"/>Male</td>
+  <td><input type="radio" th:field="*{gender}" value="F"/>Female</td>
  </tr>
  
  </table>
