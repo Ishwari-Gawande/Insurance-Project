@@ -9,11 +9,5 @@ import in.usermangement.entities.UserAccount;
 @Controller
 public class UserAccountController {
 
-	@GetMapping("/")
-	public String index(Model model) {
-	
-		model.addAttribute("user",new UserAccount());
-		
-		return "index";
-	}
+
 }
