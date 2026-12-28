@@ -9,6 +9,9 @@ import in.usermangement.entities.UserAccount;
 
 public interface UserAccountRepo extends JpaRepository<UserAccount,Integer>{
 
-		
+	@Modifying
+	@Transactional
+	@Query("UPDATE UserAccount SET activeSw = :status WHERE userId = :userId")
+public void updateUserAccStatus(Integer userId,String status);	
 	
 }
