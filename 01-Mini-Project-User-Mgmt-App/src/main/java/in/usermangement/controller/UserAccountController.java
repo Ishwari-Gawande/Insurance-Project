@@ -24,10 +24,9 @@ public class UserAccountController {
   }
 	
 	@PostMapping("/save-user")
-	public String handleSubmitBtn(UserAccount user,Model model) {
-
-		System.out.println(user);
-		
-		return "index";
+	public String handleSubmitBtn(UserAccount user, Model model) {
+	    System.out.println(user);
+	    model.addAttribute("user", user);
+	    return "index";
 	}
 }
