@@ -9,6 +9,9 @@ import in.usermangement.entities.UserAccount;
 @Controller
 public class UserAccountController {
 
+	@Autowired
+	private UserAccountService service;
+	
 	@GetMapping("/")
 	public String index(Model model) {
 	
