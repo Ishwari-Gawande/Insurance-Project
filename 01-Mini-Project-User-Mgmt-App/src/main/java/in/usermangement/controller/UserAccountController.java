@@ -1,5 +1,7 @@
 package in.usermangement.controller;
 
+import java.util.List;
+
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
@@ -33,5 +35,15 @@ public class UserAccountController {
 		model.addAttribute("msg",msg);
 		
 	    return "index";
+	}
+	
+	@GetMapping("/users")
+	public String getUser(Model model) {
+
+	    List<UserAccount> userList = service.getAllUserAccounts();
+
+	    model.addAttribute("users", userList);
+
+	    return "view-users";
 	}
 }
