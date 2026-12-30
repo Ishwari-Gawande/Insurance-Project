@@ -12,7 +12,9 @@
   
  <div class="container mt-5">
  <h3>User Account Form</h3>
- </div>
+ 
+<p th:text="${msg}" class="text-success"></p>
+
  
  <form th:action="@{/save-user}" th:object="${user}" method="post">
  
@@ -54,6 +56,7 @@
   <input type="submit" value="submit" class="btn btn-primary">
  
  </form>
+  </div>
     <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
   </body>
 </html>
