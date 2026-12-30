@@ -47,6 +47,9 @@
                     <th>DOB</th>
                     <th>Gender</th>
                     <th>Phno</th>
+                    <th>Edit</th>
+                    <th>Delete</th>
+                    <th>Action</th>
                 </tr>
             </thead>
 
@@ -60,8 +63,10 @@
                     <td th:text="${user.dob}"></td>
                     <td th:text="${user.gender}"></td>
                     <td th:text="${user.phno}"></td>
-
-                </tr>
+                    <td><a href="#"class ="btn btn-primary">Edit</a></td>
+                    <td><a href="#"class ="btn btn-danger">Delete</a></td>
+                    <td><a href="#"class ="btn btn-danger">De-Activate</a></td>
+           </tr>
 
             </tbody>
 
