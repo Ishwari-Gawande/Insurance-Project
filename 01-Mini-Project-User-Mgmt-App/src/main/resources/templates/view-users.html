@@ -65,6 +65,13 @@
                     <td th:text="${user.phno}"></td>
                     <td><a href="#"class ="btn btn-primary">Edit</a></td>
                     <td><a href="#"class ="btn btn-danger">Delete</a></td>
+                    
+                    <span th:switch="${user.activeSw}">
+                    <i th:case="Apple" class ="fas fa-check red-text"></i>
+                    <i th:case="Orange" class="fas fa-times orange-text"></i>
+                    <i th:case="*" class="fas fa-times yellow-text"></i>
+                    </span>
+                    
                     <td><a href="#"class ="btn btn-danger">De-Activate</a></td>
            </tr>
 
