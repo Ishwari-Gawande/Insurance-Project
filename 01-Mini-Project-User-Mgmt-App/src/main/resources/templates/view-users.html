@@ -67,10 +67,11 @@
                     <td><a href="#"class ="btn btn-danger">Delete</a></td>
                     
                     <span th:switch="${user.activeSw}">
-                    <i th:case="Apple" class ="fas fa-check red-text"></i>
-                    <i th:case="Orange" class="fas fa-times orange-text"></i>
-                    <i th:case="*" class="fas fa-times yellow-text"></i>
-                    </span>
+                    <i th:case="Y" class ="fas fa-check red-text"></i>
+                    <td><a href="#"class ="btn btn-danger">De-Activate</a></td>
+                    <i th:case="N" class="fas fa-times orange-text"></i>
+                     <td><a href="#"class ="btn btn-success">Activate</a></td>
+                        </span>
                     
                     <td><a href="#"class ="btn btn-danger">De-Activate</a></td>
            </tr>
