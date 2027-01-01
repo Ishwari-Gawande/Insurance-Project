@@ -58,5 +58,11 @@ public class UserAccountController {
 		return "index";
 	}
 	
+	@GetMapping("/delete")
+	public String deleteUser(Integer uid,Model model) {
+		
+	boolean deleteUserAcc=	service.deleteUserAcc(uid);
 	
+	return "redirect:/users";
+	}
 }
