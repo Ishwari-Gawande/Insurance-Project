@@ -48,6 +48,7 @@ public class UserAccountController {
 	    return "view-users";
 	}
 	
+	@GetMapping("/edit")
 	public String editUser(@RequestParam("id") Integer id,Model model) {
 		
 		UserAccount userAcc=service.getUserAcc(id);
@@ -56,4 +57,6 @@ public class UserAccountController {
 		
 		return "index";
 	}
+	
+	
 }
