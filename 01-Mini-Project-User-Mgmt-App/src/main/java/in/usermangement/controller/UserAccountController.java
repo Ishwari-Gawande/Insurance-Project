@@ -8,6 +8,7 @@ import org.springframework.ui.Model;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.ModelAttribute;
 import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.RequestParam;
 
 import in.usermangement.entities.UserAccount;
 import in.usermangement.service.UserAccountService;
@@ -45,5 +46,14 @@ public class UserAccountController {
 	    model.addAttribute("users", userList);
 
 	    return "view-users";
+	}
+	
+	public String editUser(@RequestParam("id") Integer id,Model model) {
+		
+		UserAccount userAcc=service.getUserAcc(id);
+		
+		model.addAttribute("user",userAcc);
+		
+		return "index";
 	}
 }
