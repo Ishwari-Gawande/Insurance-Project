@@ -59,10 +59,10 @@ public class UserAccountController {
 	}
 	
 	@GetMapping("/delete")
-	public String deleteUser(Integer uid,Model model) {
-		
-	boolean deleteUserAcc=	service.deleteUserAcc(uid);
-	
-	return "redirect:/users";
+	public String deleteUser(@RequestParam("id") Integer uid, Model model) {
+
+	    boolean deleteUserAcc = service.deleteUserAcc(uid);
+
+	    return "redirect:/users";
 	}
 }
