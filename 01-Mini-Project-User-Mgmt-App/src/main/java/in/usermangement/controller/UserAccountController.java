@@ -65,4 +65,12 @@ public class UserAccountController {
 
 	    return "redirect:/users";
 	}
+	
+	@GetMapping("/update")
+	public String statusUpdate(@RequestParam("uid") Integer uid, @RequestParam("status") String status) {
+		
+		service.updateUserAccStatus(uid, status);
+		
+		return "redirect:/users";
+	}
 }
