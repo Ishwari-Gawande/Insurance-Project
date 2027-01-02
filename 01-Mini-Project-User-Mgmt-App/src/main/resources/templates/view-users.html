@@ -77,12 +77,12 @@
 
                             <span th:case="'Y'"><i class="fas fa-check text-success"></i>
 
-                                <a th:href="@{/update?(id=${user.userId}) , (status=N)}" class="btn btn-danger">De-Activate</a>
+                                <a th:href="@{/update?(id=${user.userId},status=N)}" class="btn btn-danger">De-Activate</a>
                             </span>
 
                             <span th:case="'N'"><i class="fas fa-times text-danger"></i>
 
-                                <a th:href="@{/update?(id=${user.userId}), (status=Y)}"class="btn btn-success">Activate</a>
+                                <a th:href="@{/update?(id=${user.userId},status=Y)}"class="btn btn-success">Activate</a>
                             </span>
 
                         </span>
